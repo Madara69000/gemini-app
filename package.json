@@ -1,0 +1,16 @@
+{
+  "name": "c3po-desktop",
+  "version": "1.0.0",
+  "description": "Application bureau pour ouvrir un Gem spécifique",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . c3po-desktop --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
